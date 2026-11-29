@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Database OCC</title>
-<!-- db-occ – app di consultazione e modifica (Claudia). v47, 29/11/2026 (db v11bko): note sulla formazione dei Gestori (colonna «Note» nella vista Bienni, elenco delle note e «+ Aggiungi nota» per l'admin nel dettaglio del Gestore); v46, 29/11/2026: nella scheda «Formazione Gestori» i corsi art. 356 CCII valgono come aggiornamento (db v11bkm); v45, 29/11/2026 (db v11bkj/v11bkk): scheda «Formazione Gestori» per lo staff (bienni e scadenze dell'aggiornamento di 40 ore dalla data del PDG di iscrizione, attestati, iscrizioni e cancellazioni, decreti del Ministero; filtri, CSV e stampa; dettaglio per Gestore) e riquadro «Iscrizione al Ministero e formazione» nella scheda del Gestore; v44, 27/11/2026 (riunione del Gruppo del 23/11): significato di ogni stato nella legenda, nei conteggi e nel menu dello stato (passando il mouse) e riquadro «Significato degli stati» nella finestra delle tappe; v43, 27/11/2026 (richieste di BERTINO Albino e di Giampaolo): colori degli stati come da proposta del Gruppo (da fare bianco, in corso azzurro, in attesa di riscontro e di documenti arancione, bloccato rosso, fatto e non necessario verde) nelle caselle e nei menu di stato della finestra «Tappe e sottotappe»; «Griglia delle sottotappe» → griglia di tappe e sottotappe con il menu «Colonne» (solo le tappe, tutte le tappe con tutte le sottotappe, una tappa con le sue sottotappe per tutte le procedure, una sola sottotappa); conteggi per stato cliccabili sopra la griglia e l'elenco (clic → elenco delle procedure in quello stato); v42, 24/11/2026: scheda «Pagamenti» per l'admin (db v11bjw: viste v_pagamenti_procedure, v_pagamenti_previsti, v_scadenziario_incassi): per ogni procedura con preventivo firmato dovuto a oggi, versato, scoperto e prossima scadenza; vista «Scadenziario» dei prossimi incassi concordati; dettaglio delle rate con lo stato; riquadro «Pagamenti previsti» nella scheda procedura; v41, 21/11/2026: provvedimenti del Tribunale (sentenze e decreti originali, db v11bih/v11bii, tabella sentenze_procedure, Storage privato «sentenze») apribili con l'icona 📄 nella scheda «Omologhe» (colonna Provvedimento, filtro «solo con provvedimento») e nel riquadro «Esito in Tribunale» della procedura; link temporanei (10 minuti) solo per chi è abilitato; v40, 20/11/2026: incassi ↔ bonifici ai Gestori (db v11g): nella scheda «Incassi» quota dei Gestori, già pagato, data del bonifico, residuo e stato del pagamento (vista v_incassi_pagamenti), filtro «Pagamento Gestori»; nel dettaglio del movimento le quote per Gestore con pagato, residuo e bonifici (v_incassi_quote); «Da pagare» calcolata dal residuo (comprese le integrazioni, es. SCHIMICCI); «Crea bonifico» aggiunge sempre righe nuove (pagamenti in più volte); nel bonifico la colonna saldo/acconto; v39, 20/11/2026: scheda «Finpiemonte» per l'admin (contributi regionali Misure A e B, db v11fp: elenco con avvisi, scadenze, controllo con la banca, dettaglio con la cronologia) e riquadro «Contributo Finpiemonte» nella scheda procedura; v38, 19/11/2026: scheda «Preventivi» (vista v_preventivi_riepilogo, db v11d: stato, importi, rate, dettaglio di ogni preventivo) e riquadro «Preventivo» nella scheda procedura; il campo Preventivo della procedura ora si aggiorna da solo dal preventivo vigente; v37, 18/11/2026: finestra «Tappe e sottotappe» più larga (fino a 1200 px) e sottotappe chiuse sotto ogni tappa, da aprire con ▸/▾ (o «Espandi tutte»); v36, 17/11/2026: la scheda «Condivise dei colleghi» si chiama «Condivise» (anche nel filtro della griglia); v35, 17/11/2026: per gli Ausiliari (D'ORSI) la nota di «Le mie procedure» dice «Le procedure del Gestore che affianca (…)»; v34, 17/11/2026: colonne Nome PEC e Utente PEC anche in «Le mie procedure» (modificabili dai Volenterosi sulle proprie condivise); v33: colonne Nome PEC e Utente PEC in «Condivise dei colleghi», modificabili dai Volenterosi (rpc aggiorna_pec_condivisa, db v10q); v32: esiti negativi e depositate in «Omologhe»; v31: scheda «Omologhe» (vista v_omologhe) e riquadro «Esito in Tribunale» nella scheda procedura. Apri il file nel browser. -->
+<!-- db-occ – app di consultazione e modifica (Claudia). v48, 29/11/2026 (db v11bkp): scheda «Rifiuti Gestori» per lo staff (Codice Etico art. 1: situazione per Gestore nel triennio mobile, elenco dei rifiuti con motivazione, filtri, CSV e stampa; nel dettaglio l'admin indica se ogni rifiuto è giustificato, con una nota) e riquadro «Rifiuti delle nomine» nella scheda del Gestore; v47, 29/11/2026 (db v11bko): note sulla formazione dei Gestori (colonna «Note» nella vista Bienni, elenco delle note e «+ Aggiungi nota» per l'admin nel dettaglio del Gestore); v46, 29/11/2026: nella scheda «Formazione Gestori» i corsi art. 356 CCII valgono come aggiornamento (db v11bkm); v45, 29/11/2026 (db v11bkj/v11bkk): scheda «Formazione Gestori» per lo staff (bienni e scadenze dell'aggiornamento di 40 ore dalla data del PDG di iscrizione, attestati, iscrizioni e cancellazioni, decreti del Ministero; filtri, CSV e stampa; dettaglio per Gestore) e riquadro «Iscrizione al Ministero e formazione» nella scheda del Gestore; v44, 27/11/2026 (riunione del Gruppo del 23/11): significato di ogni stato nella legenda, nei conteggi e nel menu dello stato (passando il mouse) e riquadro «Significato degli stati» nella finestra delle tappe; v43, 27/11/2026 (richieste di BERTINO Albino e di Giampaolo): colori degli stati come da proposta del Gruppo (da fare bianco, in corso azzurro, in attesa di riscontro e di documenti arancione, bloccato rosso, fatto e non necessario verde) nelle caselle e nei menu di stato della finestra «Tappe e sottotappe»; «Griglia delle sottotappe» → griglia di tappe e sottotappe con il menu «Colonne» (solo le tappe, tutte le tappe con tutte le sottotappe, una tappa con le sue sottotappe per tutte le procedure, una sola sottotappa); conteggi per stato cliccabili sopra la griglia e l'elenco (clic → elenco delle procedure in quello stato); v42, 24/11/2026: scheda «Pagamenti» per l'admin (db v11bjw: viste v_pagamenti_procedure, v_pagamenti_previsti, v_scadenziario_incassi): per ogni procedura con preventivo firmato dovuto a oggi, versato, scoperto e prossima scadenza; vista «Scadenziario» dei prossimi incassi concordati; dettaglio delle rate con lo stato; riquadro «Pagamenti previsti» nella scheda procedura; v41, 21/11/2026: provvedimenti del Tribunale (sentenze e decreti originali, db v11bih/v11bii, tabella sentenze_procedure, Storage privato «sentenze») apribili con l'icona 📄 nella scheda «Omologhe» (colonna Provvedimento, filtro «solo con provvedimento») e nel riquadro «Esito in Tribunale» della procedura; link temporanei (10 minuti) solo per chi è abilitato; v40, 20/11/2026: incassi ↔ bonifici ai Gestori (db v11g): nella scheda «Incassi» quota dei Gestori, già pagato, data del bonifico, residuo e stato del pagamento (vista v_incassi_pagamenti), filtro «Pagamento Gestori»; nel dettaglio del movimento le quote per Gestore con pagato, residuo e bonifici (v_incassi_quote); «Da pagare» calcolata dal residuo (comprese le integrazioni, es. SCHIMICCI); «Crea bonifico» aggiunge sempre righe nuove (pagamenti in più volte); nel bonifico la colonna saldo/acconto; v39, 20/11/2026: scheda «Finpiemonte» per l'admin (contributi regionali Misure A e B, db v11fp: elenco con avvisi, scadenze, controllo con la banca, dettaglio con la cronologia) e riquadro «Contributo Finpiemonte» nella scheda procedura; v38, 19/11/2026: scheda «Preventivi» (vista v_preventivi_riepilogo, db v11d: stato, importi, rate, dettaglio di ogni preventivo) e riquadro «Preventivo» nella scheda procedura; il campo Preventivo della procedura ora si aggiorna da solo dal preventivo vigente; v37, 18/11/2026: finestra «Tappe e sottotappe» più larga (fino a 1200 px) e sottotappe chiuse sotto ogni tappa, da aprire con ▸/▾ (o «Espandi tutte»); v36, 17/11/2026: la scheda «Condivise dei colleghi» si chiama «Condivise» (anche nel filtro della griglia); v35, 17/11/2026: per gli Ausiliari (D'ORSI) la nota di «Le mie procedure» dice «Le procedure del Gestore che affianca (…)»; v34, 17/11/2026: colonne Nome PEC e Utente PEC anche in «Le mie procedure» (modificabili dai Volenterosi sulle proprie condivise); v33: colonne Nome PEC e Utente PEC in «Condivise dei colleghi», modificabili dai Volenterosi (rpc aggiorna_pec_condivisa, db v10q); v32: esiti negativi e depositate in «Omologhe»; v31: scheda «Omologhe» (vista v_omologhe) e riquadro «Esito in Tribunale» nella scheda procedura. Apri il file nel browser. -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
 <style>
 :root{--bg:#f6f7f9;--pane:#fff;--ink:#1d2430;--mute:#667085;--line:#e3e6eb;--acc:#1f6f5c;--acc2:#e7f3ef;--warn:#b54708;--warnbg:#fff4e5;--err:#b42318;--errbg:#fdecea;--ok:#067647;--th:#1f4e79;--thtx:#ffffff}
@@ -241,7 +241,7 @@ async function entra() {
   if (S.me.cambio_password) return schermataPrimaPassword();
   const vol = S.me.ruolo === 'volenteroso', ante = S.me.ruolo === 'anteprima', gest = S.me.ruolo === 'gestore' || ante;
   if (vol || gest) S.tab = 'mie';
-  const schede = (gest || vol) ? [['mie', 'Le mie procedure']] : [['procedure','Procedure'],['adempimenti','Condivise'],['gestori','Gestori'],['formazione','Formazione Gestori'],['monitoraggio','Monitoraggio'],['omologhe','Omologhe'],['preventivi','Preventivi'],['pagamenti','Pagamenti'],['finpiemonte','Finpiemonte'],['incassi','Incassi'],['estratto','Estratto conto'],['dapagare','Da pagare'],['bonifici','Bonifici'],['report','Report DGSTAT'],['registro','Registro modifiche']];
+  const schede = (gest || vol) ? [['mie', 'Le mie procedure']] : [['procedure','Procedure'],['adempimenti','Condivise'],['gestori','Gestori'],['formazione','Formazione Gestori'],['rifiuti','Rifiuti Gestori'],['monitoraggio','Monitoraggio'],['omologhe','Omologhe'],['preventivi','Preventivi'],['pagamenti','Pagamenti'],['finpiemonte','Finpiemonte'],['incassi','Incassi'],['estratto','Estratto conto'],['dapagare','Da pagare'],['bonifici','Bonifici'],['report','Report DGSTAT'],['registro','Registro modifiche']];
   $('#app').innerHTML = `<header><h1>Database OCC</h1><nav>${schede.map(([k,t]) => `<button data-t="${k}" onclick="vai('${k}')">${t}</button>`).join('')}</nav>
   <span class="chi">${h(S.me.nome || utente.email)} · <a href="#" onclick="cambiaPassword();return false">cambia password</a> · <a href="#" onclick="esci();return false">esci</a></span></header><main id="main">Caricamento…</main>`;
   try {
@@ -253,7 +253,7 @@ async function entra() {
 function vai(t) {
   S.tab = t; chiudi();
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.t === t));
-  ({adempimenti: tabAdempimenti, mie: tabMie, procedure: tabProcedure, gestori: tabGestori, formazione: tabFormazione, monitoraggio: tabMonitoraggio, omologhe: tabOmologhe, preventivi: tabPreventivi, pagamenti: tabPagamenti, finpiemonte: tabFinpiemonte, incassi: tabIncassi, estratto: tabEstratto, dapagare: tabDaPagare, bonifici: tabBonifici, report: tabReport, registro: tabRegistro})[t]();
+  ({adempimenti: tabAdempimenti, mie: tabMie, procedure: tabProcedure, gestori: tabGestori, formazione: tabFormazione, rifiuti: tabRifiuti, monitoraggio: tabMonitoraggio, omologhe: tabOmologhe, preventivi: tabPreventivi, pagamenti: tabPagamenti, finpiemonte: tabFinpiemonte, incassi: tabIncassi, estratto: tabEstratto, dapagare: tabDaPagare, bonifici: tabBonifici, report: tabReport, registro: tabRegistro})[t]();
 }
 function apri(tit, html, largo) { $('#drawer').classList.toggle('largo', !!largo); $('#dtit').textContent = tit; $('#dcorpo').innerHTML = html; $('#drawer').classList.add('on'); $('#drawer').scrollTop = 0; }
 function chiudi() { $('#drawer').classList.remove('on'); }
@@ -314,6 +314,7 @@ function stampaVista(id) {
   if (id === 'prev') { const f = S.fprev || {}; return stampaHtml('Preventivi del compenso OCC', `${n} procedure · ` + filtriTesto([['cerca', f.q], ['stato', f.s], ['redatto dal', data(f.dal)], ['al', data(f.al)], ['solo con rate', f.r ? 'sì' : ''], ['solo con note di controllo', f.d ? 'sì' : '']]), tabellaStampa('prev')); }
   if (id === 'fp') { const f = S.ffp || {}; return stampaHtml({elenco: 'Contributi Finpiemonte', scadenze: 'Contributi Finpiemonte – scadenze', quadratura: 'Contributi Finpiemonte – controllo con la banca'}[f.v] || 'Contributi Finpiemonte', `${n} righe · ` + filtriTesto([['cerca', f.q], ['misura', f.m], ['stato', STATI_FP_TIT[f.s]], ['Gestore', f.g], ['solo con avvisi', f.av ? 'sì' : '']]), tabellaStampa('fp')); }
   if (id === 'form') { const f = S.fform || {}; return stampaHtml({bienni: 'Formazione dei Gestori – bienni e scadenze', att: 'Formazione dei Gestori – attestati', isc: 'Gestori – iscrizioni e cancellazioni', pdg: 'Decreti del Ministero (PDG)'}[f.v], `${n} righe · ` + filtriTesto([['cerca', f.q], ['esito', f.v === 'bienni' ? f.e : ''], ['scadenza entro', f.v === 'bienni' ? data(f.s) : ''], ['tipo', f.v === 'att' ? f.t : '']]), tabellaStampa('form')); }
+  if (id === 'rif') { const f = S.frif || {}; return stampaHtml(f.v === 'el' ? 'Rifiuti delle nomine dei Gestori' : 'Rifiuti delle nomine – situazione per Gestore', `${n} righe · Codice Etico art. 1: più di tre rifiuti senza giustificato motivo nel triennio = cancellazione · ` + filtriTesto([['cerca', f.q], ['situazione', f.v === 'gest' ? f.s : ''], ['giustificato', f.v === 'el' ? {null: 'da valutare', true: 'giustificato', false: 'senza giustificato motivo'}[f.g] : ''], ['categoria', f.v === 'el' ? f.c : ''], ['solo nel triennio', f.v === 'el' && f.t ? 'sì' : '']]), tabellaStampa('rif')); }
   if (id === 'om') { const f = S.fom || {}; return stampaHtml('Omologhe e insinuazione del compenso OCC', `${n} procedure · ` + filtriTesto([['cerca', f.q], ['situazione', f.s], ['esito', f.e], ['omologa dal', data(f.dal)], ['al', data(f.al)]]), tabellaStampa('om')); }
 }
 const btnStampa = id => `<button class="b2" onclick="stampaVista('${id}')" title="Stampa l'elenco con i filtri attuali; per il PDF scegli «Salva come PDF» come stampante">Stampa / PDF</button>`;
@@ -966,6 +967,86 @@ async function caricaFormGest(gid) {
   if (!$('#formGest') || !corpo) return;
   $('#formGest').innerHTML = `<div class="box"><h3>Iscrizione al Ministero e formazione</h3>${corpo}</div>`;
 }
+// ---------- RIFIUTI DEI GESTORI (v48, db v11bkp): Codice Etico art. 1, più di tre rifiuti senza giustificato motivo nel triennio = cancellazione ----------
+const SIT_RIF = ['oltre il limite (cancellazione)', 'oltre il limite se non giustificati: da valutare', 'entro il limite', 'nessun rifiuto nel triennio'];
+const rifTag = s => s ? `<span class="tag ${s.startsWith('oltre il limite (') ? 'e' : s.startsWith('oltre') ? 'w' : ''}">${h(s)}</span>` : '';
+const giuTag = v => v === true ? '<span class="tag">giustificato</span>' : v === false ? '<span class="tag e">senza giustificato motivo</span>' : '<span class="tag w">da valutare</span>';
+const nelTriennio = r => { const d = r.data_rifiuto || r.data_nomina; const t = new Date(); t.setFullYear(t.getFullYear() - 3); return d > t.toISOString().slice(0, 10); };
+async function tabRifiuti() {
+  $('#main').innerHTML = 'Caricamento…';
+  try { [S.rifG, S.rif] = await Promise.all([api.list('v_gestori_rifiuti', {order: [['rifiuti_triennio', false], ['gestore']]}), api.list('gestori_rifiuti', {order: [['data_rifiuto', false]]})]); }
+  catch (e) { $('#main').innerHTML = `<div class="avviso">Dati dei rifiuti non disponibili: ${h(e.message)}</div>`; return; }
+  const nomeG = id => { const g = (S.gestori || []).find(x => x.id === id); return g ? g.cognome + ' ' + g.nome : ''; };
+  S.rif.forEach(r => { r._gestore = nomeG(r.gestore_id); r._data = r.data_rifiuto || r.data_nomina; r._tri = nelTriennio(r); });
+  const f = S.frif || (S.frif = {v: 'gest', t: true}), conta = {};
+  S.rifG.forEach(r => conta[r.situazione] = (conta[r.situazione] || 0) + 1);
+  const cats = [...new Set(S.rif.map(r => r.categoria).filter(Boolean))].sort();
+  $('#main').innerHTML = `<div class="filtri">
+   <label>Vista<select id="rv">${opt([['gest', 'Per Gestore'], ['el', 'Elenco dei rifiuti']], f.v)}</select></label>
+   <label>Cerca<input id="rq" placeholder="Gestore, debitore, motivazione" value="${h(f.q)}" size="28"></label>
+   <label ${f.v === 'gest' ? '' : 'style="display:none"'}>Situazione<select id="rs">${opt(SIT_RIF.filter(s => conta[s]).map(s => [s, `${s} (${conta[s]})`]), f.s, 'tutte')}</select></label>
+   <label ${f.v === 'el' ? '' : 'style="display:none"'}>Giustificato<select id="rg">${opt([['null', 'da valutare'], ['true', 'giustificato'], ['false', 'senza giustificato motivo']], f.g, 'tutti')}</select></label>
+   <label ${f.v === 'el' ? '' : 'style="display:none"'}>Categoria<select id="rc">${opt(cats.map(c => [c, c]), f.c, 'tutte')}</select></label>
+   <label style="flex-direction:row;align-items:center;gap:4px" ${f.v === 'el' ? '' : 'hidden'}><input type="checkbox" id="rt" ${f.t ? 'checked' : ''}>solo nel triennio</label>
+   <button class="b2" onclick="scaricaCSV('rifiuti-gestori_' + oggi() + '.csv', (S.rows_rif || []).map(({_tri, ...r}) => r))">Esporta CSV</button>${btnStampa('rif')}</div>
+   <p class="nota">Codice Etico, art. 1: il rifiuto dell'incarico <b>senza giustificato motivo</b>, quando reiterato per più di tre volte nell'arco del triennio, comporta la cancellazione dall'elenco dell'OCC. Triennio mobile: ultimi tre anni da oggi. «Occasioni» = giorni distinti (più procedure rifiutate con una sola comunicazione). Fonti: Fallco (dichiarazioni di rifiuto), scheda RIFIUTI del registro, Lexdebita. Clic su una riga per vedere i rifiuti del Gestore e, per l'admin, indicare se sono giustificati.</p><div id="lista"></div>`;
+  $('#rv').addEventListener('change', () => { S.frif.v = $('#rv').value; tabRifiuti(); });
+  ['rq', 'rs', 'rg', 'rc', 'rt'].forEach(id => $('#' + id).addEventListener(id === 'rq' ? 'input' : 'change', disegnaRif));
+  disegnaRif();
+}
+S.ridisegna_rif = () => disegnaRif();
+function disegnaRif() {
+  const f = Object.assign(S.frif, {q: $('#rq').value.trim().toLowerCase(), s: $('#rs').value, g: $('#rg').value, c: $('#rc').value, t: $('#rt').checked});
+  if (f.v === 'el') {
+    const righe = S.rif.filter(r => (!f.q || [r._gestore, r.debitore, r.protocollo, r.motivazione].join(' ').toLowerCase().includes(f.q)) && (!f.g || String(r.giustificato) === f.g) && (!f.c || r.categoria === f.c) && (!f.t || r._tri));
+    $('#lista').innerHTML = `<div class="conta">${righe.length} rifiuti</div>` + tabella('rif', [
+      {t: 'Data', v: r => r._data, f: r => data(r._data) + (r._tri ? '' : ' <span class="nota">fuori triennio</span>')}, {t: 'Gestore', v: r => r._gestore},
+      {t: 'Procedura', v: r => r.protocollo, f: r => `${h(r.protocollo)} <span class="nota">${h(r.debitore)}</span>`, w: 1}, {t: 'Tipo', v: r => r.tipo},
+      {t: 'Categoria', v: r => r.categoria}, {t: 'Motivazione', v: r => r.motivazione, f: r => r.motivazione ? h(r.motivazione) : '<span class="tag w">da leggere</span>', w: 1},
+      {t: 'Giustificato', v: r => String(r.giustificato), f: r => giuTag(r.giustificato)}, {t: 'Fonte', v: r => r.fonte}], righe, 'apriRifGest');
+    return;
+  }
+  const righe = S.rifG.filter(r => (!f.q || [r.gestore, r.status].join(' ').toLowerCase().includes(f.q)) && (!f.s || r.situazione === f.s));
+  $('#lista').innerHTML = `<div class="conta">${righe.length} Gestori con rifiuti</div>` + tabella('rif', [
+    {t: 'Gestore', v: r => r.gestore}, {t: 'Status', v: r => r.status, w: 1},
+    {t: 'Nel\ntriennio', n: 1, v: r => r.rifiuti_triennio, f: r => r.rifiuti_triennio > 3 ? `<b>${r.rifiuti_triennio}</b>` : String(r.rifiuti_triennio)},
+    {t: 'Occasioni\nnel triennio', n: 1, v: r => r.occasioni_triennio},
+    {t: 'Senza giust.\nmotivo', n: 1, v: r => r.senza_giustificato_motivo_triennio, f: r => r.senza_giustificato_motivo_triennio || ''},
+    {t: 'Da\nvalutare', n: 1, v: r => r.da_valutare_triennio, f: r => r.da_valutare_triennio || ''},
+    {t: 'Giustificati', n: 1, v: r => r.giustificati_triennio, f: r => r.giustificati_triennio || ''},
+    {t: 'Situazione', v: r => SIT_RIF.indexOf(r.situazione), f: r => rifTag(r.situazione)},
+    {t: 'Totale', n: 1, v: r => r.rifiuti_totali}, {t: 'Ultimo\nrifiuto', v: r => r.ultimo_rifiuto, f: r => data(r.ultimo_rifiuto)},
+    {t: 'Il più vecchio del\ntriennio esce il', v: r => r.esce_dal_triennio_il || '', f: r => data(r.esce_dal_triennio_il)}], righe, 'apriRifGest');
+}
+async function htmlRifGest(gid) {
+  const rr = (S.rif && S.rif.length ? S.rif.filter(r => r.gestore_id === gid) : await api.list('gestori_rifiuti', {f: [['eq', 'gestore_id', gid]], order: [['data_rifiuto', false]]}))
+    .map(r => Object.assign(r, {_data: r.data_rifiuto || r.data_nomina, _tri: nelTriennio(r)})).sort((a, b) => (b._data || '').localeCompare(a._data || ''));
+  if (!rr.length) return '';
+  const adm = S.me && S.me.ruolo === 'admin', tri = rr.filter(r => r._tri);
+  return `<p>Nel triennio: <b>${tri.length}</b> rifiuti (${tri.filter(r => r.giustificato === false).length} senza giustificato motivo, ${tri.filter(r => r.giustificato == null).length} da valutare, ${tri.filter(r => r.giustificato === true).length} giustificati) · in totale ${rr.length}</p>
+   <table><thead><tr><th>Data</th><th>Procedura</th><th>Tipo</th><th>Motivazione</th><th>Giustificato</th><th>Decisione</th></tr></thead><tbody>${rr.map(r => `<tr id="rif${r.id}"><td>${data(r._data)}${r._tri ? '' : '<br><span class="nota">fuori triennio</span>'}</td><td>${h(r.protocollo)}<br><span class="nota">${h(r.debitore)}</span></td><td>${h(r.tipo)}<br><span class="nota">${h(r.categoria)}</span></td><td class="wrap">${r.motivazione ? h(r.motivazione) : '<span class="tag w">da leggere</span>'}<br><span class="nota">${h(r.fonte)}</span></td>
+     <td>${adm ? `<select data-c="giustificato" onchange="salva(()=>salvaRif(${r.id}),this)">${opt([['', 'da valutare'], ['true', 'giustificato'], ['false', 'senza giustificato motivo']], r.giustificato == null ? '' : String(r.giustificato))}</select>` : giuTag(r.giustificato)}</td>
+     <td>${adm ? `<input data-c="decisione_note" value="${h(r.decisione_note)}" placeholder="nota sulla decisione" onchange="salva(()=>salvaRif(${r.id}),this)">` : h(r.decisione_note)}</td></tr>`).join('')}</tbody></table>`;
+}
+async function salvaRif(id) {
+  const tr = $('#rif' + id), g = tr.querySelector('[data-c="giustificato"]').value, n = tr.querySelector('[data-c="decisione_note"]').value.trim();
+  const [r] = await api.update('gestori_rifiuti', {id}, {giustificato: g === '' ? null : g === 'true', decisione_note: n || null});
+  const x = (S.rif || []).find(y => y.id === id); if (x) Object.assign(x, r);
+  toast('Rifiuto aggiornato');
+  try { S.rifG = await api.list('v_gestori_rifiuti', {order: [['rifiuti_triennio', false], ['gestore']]}); if (S.tab === 'rifiuti' && $('#rv')) disegnaRif(); } catch (e) {}
+}
+async function apriRifGest(r) {
+  const gid = r.gestore_id, nome = r.gestore || r._gestore;
+  apri(`Rifiuti – ${nome}`, 'Caricamento…', true);
+  let corpo; try { corpo = await htmlRifGest(gid); } catch (e) { $('#dcorpo').innerHTML = `<div class="avviso">${h(e.message)}</div>`; return; }
+  const g = (S.rifG || []).find(x => x.gestore_id === gid);
+  $('#dcorpo').innerHTML = `<div class="box">${g ? `<p>${rifTag(g.situazione)}</p>` : ''}${corpo || '<p class="nota">Nessun rifiuto.</p>'}</div><div class="azioni"><button class="b2" onclick="apriGestore(${gid})">Apri il Gestore</button></div>`;
+}
+async function caricaRifGest(gid) {
+  let corpo; try { corpo = await htmlRifGest(gid); } catch (e) { return; }
+  if (!$('#rifGest') || !corpo) return;
+  $('#rifGest').innerHTML = `<div class="box"><h3>Rifiuti delle nomine</h3>${corpo}</div>`;
+}
 // riquadro «Pagamenti previsti» nella scheda della procedura
 async function caricaPagProc(pid) {
   let corpo; try { corpo = await htmlPagamenti(pid); } catch (e) { return; }
@@ -1340,8 +1421,8 @@ async function apriGestore(g) {
   <div class="box"><h3>Procedure (${nom.length})</h3><table><thead><tr><th>Protocollo</th><th>Debitore</th><th>Ruolo</th><th>Dal</th><th>Al</th></tr></thead><tbody>
    ${nom.map(n => { const r = princ(n.procedura_id); return `<tr class="cl" onclick="apriProcedura(${n.procedura_id})"><td>${h(r.protocollo)}</td><td>${h(r.debitore)}</td><td>${h(n.ruolo)}${n.quota < 100 ? ' ' + n.quota + '%' : ''}</td><td>${data(n.dal)}</td><td>${data(n.al)}</td></tr>`; }).join('')}</tbody></table></div>
   <div class="box"><h3>Bonifici (${bon.length})</h3><table><thead><tr><th>Data</th><th>Stato</th><th class="n">Netto</th><th>Proforma</th></tr></thead><tbody>
-   ${bon.map(b => `<tr class="cl" onclick="apriBonifico(${b.id})"><td>${data(b.data)}</td><td>${h(b.stato)}</td><td class="n">${euro(b.netto)}</td><td>${h(b.proforma_numero)}</td></tr>`).join('')}</tbody></table></div><div id="formGest"></div>`);
-  caricaFormGest(g.id);
+   ${bon.map(b => `<tr class="cl" onclick="apriBonifico(${b.id})"><td>${data(b.data)}</td><td>${h(b.stato)}</td><td class="n">${euro(b.netto)}</td><td>${h(b.proforma_numero)}</td></tr>`).join('')}</tbody></table></div><div id="formGest"></div><div id="rifGest"></div>`);
+  caricaFormGest(g.id); caricaRifGest(g.id);
 }
 async function salvaGestore() {
   const {g} = S.g, n = leggi('#fgest');
