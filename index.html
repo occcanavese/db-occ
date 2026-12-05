@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Database OCC</title>
-<!-- db-occ – app di consultazione e modifica (Claudia). v59, 30/11/2026 (richiesta di Giampaolo, db v11bkx): PDF dei preventivi (firmati e non) nel bucket privato «preventivi», apribili con 📄 nel dettaglio dei preventivi (staff e Gestori) e nella colonna PDF della scheda Preventivi dei Gestori; link temporanei di 10 minuti, i Gestori solo per le loro procedure; v58, 30/11/2026: per il ruolo «gestore» (non Volenteroso) la scheda «Condivise» non compare mai, nemmeno entrando direttamente da Preventivi o Incassi da preventivo; conteggi della barra aggiornati anche da quelle schede; v57, 30/11/2026 (richiesta di Giampaolo): la scheda «Incassi» dei Gestori si chiama «Incassi da preventivo» (riguarda solo i preventivi firmati); v56, 30/11/2026 (richiesta di Giampaolo, db v11bku): per Gestori e Volenterosi schede «Preventivi» (tutte le versioni, rate) e «Incassi» (situazione, scoperto, rate scadute, prossima scadenza, dettaglio rate e versamenti) delle sole procedure di cui sono Gestori (D'ORSI: quelle di BONGIOVANNI); versamenti con la descrizione della banca; nella scheda della procedura riquadri «Preventivo» e «Rate e acconti»; v55, 30/11/2026 (richiesta di Giampaolo): la scheda «Condivise» dei Volenterosi (e il filtro «condivise» della Griglia delle tappe) mostra tutte le procedure condivise, comprese quelle di cui sono Gestori (segnate «Sua»); prima solo quelle dei colleghi; v54, 30/11/2026 (richiesta di Giampaolo): anche per Gestori e Volenterosi le viste «Le mie procedure», «Condivise» (solo se ce ne sono) e «Griglia delle tappe» sono schede della barra verticale a sinistra, con i conteggi; v53, 29/11/2026 (richiesta di Giampaolo): nella scheda «Tappe» riquadro «Attività dei Gestori» dal registro delle modifiche (aggiornamenti, procedure toccate, tappe portate a «fatto», giorni di lavoro, ultimo aggiornamento; periodo 7/30/90 giorni o da sempre); v52, 29/11/2026 (richiesta di Giampaolo): scheda «Tappe» per il Referente – tutte le procedure seguite con percentuale di avanzamento, tappe fatte, attesa documenti, ultimo aggiornamento, filtri per Gestore e situazione, «Tappe ▸» per la finestra delle tappe; v51, 29/11/2026 (richiesta di Giampaolo): elenco delle schede in verticale in una colonna fissa a sinistra (su schermi stretti torna in alto); v50, 29/11/2026 (richiesta di Giampaolo): «Apri in un'altra scheda» e freccia «indietro» del browser (torna alla scheda o all'elenco precedente) – Ctrl/Cmd + clic o clic con la rotella su una riga apre il dettaglio in una nuova scheda del browser; tasto destro sulla prima colonna → «Apri link in nuova scheda»; v49, 29/11/2026 (richiesta di Giampaolo): la finestra di dettaglio che si apre cliccando una riga occupa tutta la pagina (prima 760 o 1200 px a destra); si chiude con «Chiudi» o Esc; v48, 29/11/2026 (db v11bkp): scheda «Rifiuti Gestori» per lo staff (Codice Etico art. 1: situazione per Gestore nel triennio mobile, elenco dei rifiuti con motivazione, filtri, CSV e stampa; nel dettaglio l'admin indica se ogni rifiuto è giustificato, con una nota) e riquadro «Rifiuti delle nomine» nella scheda del Gestore; v47, 29/11/2026 (db v11bko): note sulla formazione dei Gestori (colonna «Note» nella vista Bienni, elenco delle note e «+ Aggiungi nota» per l'admin nel dettaglio del Gestore); v46, 29/11/2026: nella scheda «Formazione Gestori» i corsi art. 356 CCII valgono come aggiornamento (db v11bkm); v45, 29/11/2026 (db v11bkj/v11bkk): scheda «Formazione Gestori» per lo staff (bienni e scadenze dell'aggiornamento di 40 ore dalla data del PDG di iscrizione, attestati, iscrizioni e cancellazioni, decreti del Ministero; filtri, CSV e stampa; dettaglio per Gestore) e riquadro «Iscrizione al Ministero e formazione» nella scheda del Gestore; v44, 27/11/2026 (riunione del Gruppo del 23/11): significato di ogni stato nella legenda, nei conteggi e nel menu dello stato (passando il mouse) e riquadro «Significato degli stati» nella finestra delle tappe; v43, 27/11/2026 (richieste di BERTINO Albino e di Giampaolo): colori degli stati come da proposta del Gruppo (da fare bianco, in corso azzurro, in attesa di riscontro e di documenti arancione, bloccato rosso, fatto e non necessario verde) nelle caselle e nei menu di stato della finestra «Tappe e sottotappe»; «Griglia delle sottotappe» → griglia di tappe e sottotappe con il menu «Colonne» (solo le tappe, tutte le tappe con tutte le sottotappe, una tappa con le sue sottotappe per tutte le procedure, una sola sottotappa); conteggi per stato cliccabili sopra la griglia e l'elenco (clic → elenco delle procedure in quello stato); v42, 24/11/2026: scheda «Pagamenti» per l'admin (db v11bjw: viste v_pagamenti_procedure, v_pagamenti_previsti, v_scadenziario_incassi): per ogni procedura con preventivo firmato dovuto a oggi, versato, scoperto e prossima scadenza; vista «Scadenziario» dei prossimi incassi concordati; dettaglio delle rate con lo stato; riquadro «Pagamenti previsti» nella scheda procedura; v41, 21/11/2026: provvedimenti del Tribunale (sentenze e decreti originali, db v11bih/v11bii, tabella sentenze_procedure, Storage privato «sentenze») apribili con l'icona 📄 nella scheda «Omologhe» (colonna Provvedimento, filtro «solo con provvedimento») e nel riquadro «Esito in Tribunale» della procedura; link temporanei (10 minuti) solo per chi è abilitato; v40, 20/11/2026: incassi ↔ bonifici ai Gestori (db v11g): nella scheda «Incassi» quota dei Gestori, già pagato, data del bonifico, residuo e stato del pagamento (vista v_incassi_pagamenti), filtro «Pagamento Gestori»; nel dettaglio del movimento le quote per Gestore con pagato, residuo e bonifici (v_incassi_quote); «Da pagare» calcolata dal residuo (comprese le integrazioni, es. SCHIMICCI); «Crea bonifico» aggiunge sempre righe nuove (pagamenti in più volte); nel bonifico la colonna saldo/acconto; v39, 20/11/2026: scheda «Finpiemonte» per l'admin (contributi regionali Misure A e B, db v11fp: elenco con avvisi, scadenze, controllo con la banca, dettaglio con la cronologia) e riquadro «Contributo Finpiemonte» nella scheda procedura; v38, 19/11/2026: scheda «Preventivi» (vista v_preventivi_riepilogo, db v11d: stato, importi, rate, dettaglio di ogni preventivo) e riquadro «Preventivo» nella scheda procedura; il campo Preventivo della procedura ora si aggiorna da solo dal preventivo vigente; v37, 18/11/2026: finestra «Tappe e sottotappe» più larga (fino a 1200 px) e sottotappe chiuse sotto ogni tappa, da aprire con ▸/▾ (o «Espandi tutte»); v36, 17/11/2026: la scheda «Condivise dei colleghi» si chiama «Condivise» (anche nel filtro della griglia); v35, 17/11/2026: per gli Ausiliari (D'ORSI) la nota di «Le mie procedure» dice «Le procedure del Gestore che affianca (…)»; v34, 17/11/2026: colonne Nome PEC e Utente PEC anche in «Le mie procedure» (modificabili dai Volenterosi sulle proprie condivise); v33: colonne Nome PEC e Utente PEC in «Condivise dei colleghi», modificabili dai Volenterosi (rpc aggiorna_pec_condivisa, db v10q); v32: esiti negativi e depositate in «Omologhe»; v31: scheda «Omologhe» (vista v_omologhe) e riquadro «Esito in Tribunale» nella scheda procedura. Apri il file nel browser. -->
+<!-- db-occ – app di consultazione e modifica (Claudia). v60, 05/12/2026 (richiesta di Giampaolo): sezione «Contabilità» per l'admin, in sola lettura – schede Bilancio (dal/al, bozze o solo definitive; clic sul conto apre il mastro), Libro giornale (filtri per conto, soggetto, stato), Partitari (saldi per soggetto di clienti, fornitori e Gestori, con i movimenti) e Piano dei conti (codici «da confermare» evidenziati); dati da occ.v_giornale e occ.conti; v59, 30/11/2026 (richiesta di Giampaolo, db v11bkx): PDF dei preventivi (firmati e non) nel bucket privato «preventivi», apribili con 📄 nel dettaglio dei preventivi (staff e Gestori) e nella colonna PDF della scheda Preventivi dei Gestori; link temporanei di 10 minuti, i Gestori solo per le loro procedure; v58, 30/11/2026: per il ruolo «gestore» (non Volenteroso) la scheda «Condivise» non compare mai, nemmeno entrando direttamente da Preventivi o Incassi da preventivo; conteggi della barra aggiornati anche da quelle schede; v57, 30/11/2026 (richiesta di Giampaolo): la scheda «Incassi» dei Gestori si chiama «Incassi da preventivo» (riguarda solo i preventivi firmati); v56, 30/11/2026 (richiesta di Giampaolo, db v11bku): per Gestori e Volenterosi schede «Preventivi» (tutte le versioni, rate) e «Incassi» (situazione, scoperto, rate scadute, prossima scadenza, dettaglio rate e versamenti) delle sole procedure di cui sono Gestori (D'ORSI: quelle di BONGIOVANNI); versamenti con la descrizione della banca; nella scheda della procedura riquadri «Preventivo» e «Rate e acconti»; v55, 30/11/2026 (richiesta di Giampaolo): la scheda «Condivise» dei Volenterosi (e il filtro «condivise» della Griglia delle tappe) mostra tutte le procedure condivise, comprese quelle di cui sono Gestori (segnate «Sua»); prima solo quelle dei colleghi; v54, 30/11/2026 (richiesta di Giampaolo): anche per Gestori e Volenterosi le viste «Le mie procedure», «Condivise» (solo se ce ne sono) e «Griglia delle tappe» sono schede della barra verticale a sinistra, con i conteggi; v53, 29/11/2026 (richiesta di Giampaolo): nella scheda «Tappe» riquadro «Attività dei Gestori» dal registro delle modifiche (aggiornamenti, procedure toccate, tappe portate a «fatto», giorni di lavoro, ultimo aggiornamento; periodo 7/30/90 giorni o da sempre); v52, 29/11/2026 (richiesta di Giampaolo): scheda «Tappe» per il Referente – tutte le procedure seguite con percentuale di avanzamento, tappe fatte, attesa documenti, ultimo aggiornamento, filtri per Gestore e situazione, «Tappe ▸» per la finestra delle tappe; v51, 29/11/2026 (richiesta di Giampaolo): elenco delle schede in verticale in una colonna fissa a sinistra (su schermi stretti torna in alto); v50, 29/11/2026 (richiesta di Giampaolo): «Apri in un'altra scheda» e freccia «indietro» del browser (torna alla scheda o all'elenco precedente) – Ctrl/Cmd + clic o clic con la rotella su una riga apre il dettaglio in una nuova scheda del browser; tasto destro sulla prima colonna → «Apri link in nuova scheda»; v49, 29/11/2026 (richiesta di Giampaolo): la finestra di dettaglio che si apre cliccando una riga occupa tutta la pagina (prima 760 o 1200 px a destra); si chiude con «Chiudi» o Esc; v48, 29/11/2026 (db v11bkp): scheda «Rifiuti Gestori» per lo staff (Codice Etico art. 1: situazione per Gestore nel triennio mobile, elenco dei rifiuti con motivazione, filtri, CSV e stampa; nel dettaglio l'admin indica se ogni rifiuto è giustificato, con una nota) e riquadro «Rifiuti delle nomine» nella scheda del Gestore; v47, 29/11/2026 (db v11bko): note sulla formazione dei Gestori (colonna «Note» nella vista Bienni, elenco delle note e «+ Aggiungi nota» per l'admin nel dettaglio del Gestore); v46, 29/11/2026: nella scheda «Formazione Gestori» i corsi art. 356 CCII valgono come aggiornamento (db v11bkm); v45, 29/11/2026 (db v11bkj/v11bkk): scheda «Formazione Gestori» per lo staff (bienni e scadenze dell'aggiornamento di 40 ore dalla data del PDG di iscrizione, attestati, iscrizioni e cancellazioni, decreti del Ministero; filtri, CSV e stampa; dettaglio per Gestore) e riquadro «Iscrizione al Ministero e formazione» nella scheda del Gestore; v44, 27/11/2026 (riunione del Gruppo del 23/11): significato di ogni stato nella legenda, nei conteggi e nel menu dello stato (passando il mouse) e riquadro «Significato degli stati» nella finestra delle tappe; v43, 27/11/2026 (richieste di BERTINO Albino e di Giampaolo): colori degli stati come da proposta del Gruppo (da fare bianco, in corso azzurro, in attesa di riscontro e di documenti arancione, bloccato rosso, fatto e non necessario verde) nelle caselle e nei menu di stato della finestra «Tappe e sottotappe»; «Griglia delle sottotappe» → griglia di tappe e sottotappe con il menu «Colonne» (solo le tappe, tutte le tappe con tutte le sottotappe, una tappa con le sue sottotappe per tutte le procedure, una sola sottotappa); conteggi per stato cliccabili sopra la griglia e l'elenco (clic → elenco delle procedure in quello stato); v42, 24/11/2026: scheda «Pagamenti» per l'admin (db v11bjw: viste v_pagamenti_procedure, v_pagamenti_previsti, v_scadenziario_incassi): per ogni procedura con preventivo firmato dovuto a oggi, versato, scoperto e prossima scadenza; vista «Scadenziario» dei prossimi incassi concordati; dettaglio delle rate con lo stato; riquadro «Pagamenti previsti» nella scheda procedura; v41, 21/11/2026: provvedimenti del Tribunale (sentenze e decreti originali, db v11bih/v11bii, tabella sentenze_procedure, Storage privato «sentenze») apribili con l'icona 📄 nella scheda «Omologhe» (colonna Provvedimento, filtro «solo con provvedimento») e nel riquadro «Esito in Tribunale» della procedura; link temporanei (10 minuti) solo per chi è abilitato; v40, 20/11/2026: incassi ↔ bonifici ai Gestori (db v11g): nella scheda «Incassi» quota dei Gestori, già pagato, data del bonifico, residuo e stato del pagamento (vista v_incassi_pagamenti), filtro «Pagamento Gestori»; nel dettaglio del movimento le quote per Gestore con pagato, residuo e bonifici (v_incassi_quote); «Da pagare» calcolata dal residuo (comprese le integrazioni, es. SCHIMICCI); «Crea bonifico» aggiunge sempre righe nuove (pagamenti in più volte); nel bonifico la colonna saldo/acconto; v39, 20/11/2026: scheda «Finpiemonte» per l'admin (contributi regionali Misure A e B, db v11fp: elenco con avvisi, scadenze, controllo con la banca, dettaglio con la cronologia) e riquadro «Contributo Finpiemonte» nella scheda procedura; v38, 19/11/2026: scheda «Preventivi» (vista v_preventivi_riepilogo, db v11d: stato, importi, rate, dettaglio di ogni preventivo) e riquadro «Preventivo» nella scheda procedura; il campo Preventivo della procedura ora si aggiorna da solo dal preventivo vigente; v37, 18/11/2026: finestra «Tappe e sottotappe» più larga (fino a 1200 px) e sottotappe chiuse sotto ogni tappa, da aprire con ▸/▾ (o «Espandi tutte»); v36, 17/11/2026: la scheda «Condivise dei colleghi» si chiama «Condivise» (anche nel filtro della griglia); v35, 17/11/2026: per gli Ausiliari (D'ORSI) la nota di «Le mie procedure» dice «Le procedure del Gestore che affianca (…)»; v34, 17/11/2026: colonne Nome PEC e Utente PEC anche in «Le mie procedure» (modificabili dai Volenterosi sulle proprie condivise); v33: colonne Nome PEC e Utente PEC in «Condivise dei colleghi», modificabili dai Volenterosi (rpc aggiorna_pec_condivisa, db v10q); v32: esiti negativi e depositate in «Omologhe»; v31: scheda «Omologhe» (vista v_omologhe) e riquadro «Esito in Tribunale» nella scheda procedura. Apri il file nel browser. -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
 <style>
 :root{--bg:#f6f7f9;--pane:#fff;--ink:#1d2430;--mute:#667085;--line:#e3e6eb;--acc:#1f6f5c;--acc2:#e7f3ef;--warn:#b54708;--warnbg:#fff4e5;--err:#b42318;--errbg:#fdecea;--ok:#067647;--th:#1f4e79;--thtx:#ffffff}
@@ -17,6 +17,8 @@ nav{display:flex;flex-direction:column;gap:2px}
 nav button{background:none;border:0;padding:7px 10px;border-radius:6px;color:var(--mute);cursor:pointer;font:inherit;text-align:left}
 nav button:hover{background:var(--bg);color:var(--ink)}
 nav button.on{background:var(--acc2);color:var(--acc);font-weight:600}
+nav .navsez{margin:10px 10px 2px;padding-top:8px;border-top:1px solid var(--line);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+tr.dacf td{background:var(--warnbg)}
 header .chi{margin-top:auto;padding:8px 6px 0;border-top:1px solid var(--line);color:var(--mute);font-size:12px;line-height:1.6}
 main{padding:16px;max-width:1400px;margin:0 auto 0 190px}
 @media (min-width:1780px){main{margin-left:calc(190px + (100vw - 190px - 1400px)/2)}}
@@ -245,15 +247,16 @@ async function entra() {
   if (S.me.cambio_password) return schermataPrimaPassword();
   const vol = S.me.ruolo === 'volenteroso', ante = S.me.ruolo === 'anteprima', gest = S.me.ruolo === 'gestore' || ante;
   if (vol || gest) S.tab = 'mie';
-  const schede = (gest || vol) ? [['mie', 'Le mie procedure'], ...(gest && !ante ? [] : [['colleghi', 'Condivise']]), ['griglia', 'Griglia delle tappe'], ['mprev', 'Preventivi'], ['mpag', 'Incassi da preventivo']] : [['procedure','Procedure'],['adempimenti','Condivise'],['tappe','Tappe'],['gestori','Gestori'],['formazione','Formazione Gestori'],['rifiuti','Rifiuti Gestori'],['monitoraggio','Monitoraggio'],['omologhe','Omologhe'],['preventivi','Preventivi'],['pagamenti','Pagamenti'],['finpiemonte','Finpiemonte'],['incassi','Incassi'],['estratto','Estratto conto'],['dapagare','Da pagare'],['bonifici','Bonifici'],['report','Report DGSTAT'],['registro','Registro modifiche']];
-  $('#app').innerHTML = `<header><h1>Database OCC</h1><nav>${schede.map(([k,t]) => `<button data-t="${k}" onclick="vai('${k}')">${t}</button>`).join('')}</nav>
+  const schede = (gest || vol) ? [['mie', 'Le mie procedure'], ...(gest && !ante ? [] : [['colleghi', 'Condivise']]), ['griglia', 'Griglia delle tappe'], ['mprev', 'Preventivi'], ['mpag', 'Incassi da preventivo']] : [['procedure','Procedure'],['adempimenti','Condivise'],['tappe','Tappe'],['gestori','Gestori'],['formazione','Formazione Gestori'],['rifiuti','Rifiuti Gestori'],['monitoraggio','Monitoraggio'],['omologhe','Omologhe'],['preventivi','Preventivi'],['pagamenti','Pagamenti'],['finpiemonte','Finpiemonte'],['incassi','Incassi'],['estratto','Estratto conto'],['dapagare','Da pagare'],['bonifici','Bonifici'],['report','Report DGSTAT'],['registro','Registro modifiche'],
+    ...(S.me.ruolo === 'admin' ? [['_sez', 'Contabilità'], ['cbil', 'Bilancio'], ['cgio', 'Libro giornale'], ['cpar', 'Partitari'], ['cpdc', 'Piano dei conti']] : [])];   // v60: sezione Contabilità (sola lettura, solo admin)
+  $('#app').innerHTML = `<header><h1>Database OCC</h1><nav>${schede.map(([k,t]) => k === '_sez' ? `<div class="navsez">${t}</div>` : `<button data-t="${k}" onclick="vai('${k}')">${t}</button>`).join('')}</nav>
   <span class="chi">${h(S.me.nome || utente.email)} · <a href="#" onclick="cambiaPassword();return false">cambia password</a> · <a href="#" onclick="esci();return false">esci</a></span></header><main id="main">Caricamento…</main>`;
   try {
     [S.gestori, S.codici] = await Promise.all([api.list('gestori', {order: [['cognome'], ['nome']]}), api.list('dgstat_codici', {order: [['ordine']]})]);
     if (!S.gestori.length && !ante) { $('#main').innerHTML = '<div class="avviso">Nessun dato visibile: l\'utente non è ancora abilitato nella tabella occ.utenti_app.</div>'; return; }
   } catch (e) { $('#main').innerHTML = `<div class="avviso">Errore di collegamento: ${h(e.message)}</div>`; return; }
   const dl = leggiLink();
-  if (dl && dl.t && schede.some(([k]) => k === dl.t)) S.tab = dl.t;
+  if (dl && dl.t && dl.t !== '_sez' && schede.some(([k]) => k === dl.t)) S.tab = dl.t;
   await vai(S.tab, true);
   try { history.replaceState(null, '', location.pathname + location.search + (dl && dl.f ? location.hash : '#t=' + encodeURIComponent(S.tab))); } catch (e) {}
   if (dl && dl.f) apriDaLink(dl);
@@ -265,7 +268,7 @@ window.addEventListener('popstate', async () => {
   if (dl.f) apriDaLink(dl); else chiudiDrawer();
 });
 // v50: «Apri in un'altra scheda» – ogni riga cliccabile ha un indirizzo (#t=scheda&f=funzione&k=chiavi): Ctrl/Cmd + clic o clic con la rotella apre il dettaglio in una nuova scheda del browser; sulla prima colonna c'è anche il menu del tasto destro «Apri link in nuova scheda»
-const CHIAVI_LINK = ['procedura_id', 'gestore_id', 'gestore', 'pratica_id', 'incasso_id', 'id', 'nominativo'];
+const CHIAVI_LINK = ['procedura_id', 'gestore_id', 'gestore', 'pratica_id', 'incasso_id', 'id', 'nominativo', 'conto', 'soggetto_id'];
 function linkRiga(onclick, r) { const k = {}; CHIAVI_LINK.forEach(c => { if (r && r[c] != null && typeof r[c] !== 'object') k[c] = r[c]; }); return '#t=' + encodeURIComponent(S.tab) + '&f=' + encodeURIComponent(onclick) + '&k=' + encodeURIComponent(JSON.stringify(k)); }
 function leggiLink() { try { const p = new URLSearchParams(location.hash.slice(1)); if (!p.get('t')) return null; return {t: p.get('t'), f: p.get('f'), k: p.get('k') ? JSON.parse(p.get('k')) : {}}; } catch (e) { return null; } }
 function apriDaLink(dl) {
@@ -274,6 +277,7 @@ function apriDaLink(dl) {
   let riga = null;
   for (const nome in S) if (nome.startsWith('rows_') && Array.isArray(S[nome])) { riga = S[nome].find(r => chiavi.length && chiavi.every(c => String(r[c]) === String(k[c]))); if (riga) break; }
   if (dl.f === 'apriGestore') return fn(riga || k.id);
+  if (/^apri(Mastro|MastroPdc|Scrittura|Partita)$/.test(dl.f)) return fn(k);   // v60: contabilità, la chiave basta
   fn(riga || k);
 }
 function nomeGestoreId(id) { const g = (S.gestori || []).find(x => x.id === id); return g ? g.cognome + ' ' + g.nome : ''; }
@@ -282,7 +286,7 @@ function vai(t, noStoria) {
   S.tab = t; chiudiDrawer();
   if (!noStoria) { const nh = '#t=' + encodeURIComponent(t); if (location.hash !== nh) try { history.pushState(null, '', location.pathname + location.search + nh); } catch (e) {} }
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.t === t));
-  return ({adempimenti: tabAdempimenti, tappe: tabTappe, mie: tabMie, colleghi: tabMie, griglia: tabMie, mprev: tabMiePrev, mpag: tabMiePag, procedure: tabProcedure, gestori: tabGestori, formazione: tabFormazione, rifiuti: tabRifiuti, monitoraggio: tabMonitoraggio, omologhe: tabOmologhe, preventivi: tabPreventivi, pagamenti: tabPagamenti, finpiemonte: tabFinpiemonte, incassi: tabIncassi, estratto: tabEstratto, dapagare: tabDaPagare, bonifici: tabBonifici, report: tabReport, registro: tabRegistro})[t]();
+  return ({adempimenti: tabAdempimenti, tappe: tabTappe, mie: tabMie, colleghi: tabMie, griglia: tabMie, mprev: tabMiePrev, mpag: tabMiePag, procedure: tabProcedure, gestori: tabGestori, formazione: tabFormazione, rifiuti: tabRifiuti, monitoraggio: tabMonitoraggio, omologhe: tabOmologhe, preventivi: tabPreventivi, pagamenti: tabPagamenti, finpiemonte: tabFinpiemonte, incassi: tabIncassi, estratto: tabEstratto, dapagare: tabDaPagare, bonifici: tabBonifici, report: tabReport, registro: tabRegistro, cbil: tabCBilancio, cgio: tabCGiornale, cpar: tabCPartitari, cpdc: tabCPiano})[t]();
 }
 function apri(tit, html, largo) { $('#drawer').classList.toggle('largo', !!largo); $('#dtit').textContent = tit; $('#dcorpo').innerHTML = html; $('#drawer').classList.add('on'); $('#drawer').scrollTop = 0; }
 function chiudiDrawer() { $('#drawer').classList.remove('on'); }
@@ -346,6 +350,17 @@ function stampaVista(id) {
   if (id === 'form') { const f = S.fform || {}; return stampaHtml({bienni: 'Formazione dei Gestori – bienni e scadenze', att: 'Formazione dei Gestori – attestati', isc: 'Gestori – iscrizioni e cancellazioni', pdg: 'Decreti del Ministero (PDG)'}[f.v], `${n} righe · ` + filtriTesto([['cerca', f.q], ['esito', f.v === 'bienni' ? f.e : ''], ['scadenza entro', f.v === 'bienni' ? data(f.s) : ''], ['tipo', f.v === 'att' ? f.t : '']]), tabellaStampa('form')); }
   if (id === 'rif') { const f = S.frif || {}; return stampaHtml(f.v === 'el' ? 'Rifiuti delle nomine dei Gestori' : 'Rifiuti delle nomine – situazione per Gestore', `${n} righe · Codice Etico art. 1: più di tre rifiuti senza giustificato motivo nel triennio = cancellazione · ` + filtriTesto([['cerca', f.q], ['situazione', f.v === 'gest' ? f.s : ''], ['giustificato', f.v === 'el' ? {null: 'da valutare', true: 'giustificato', false: 'senza giustificato motivo'}[f.g] : ''], ['categoria', f.v === 'el' ? f.c : ''], ['solo nel triennio', f.v === 'el' && f.t ? 'sì' : '']]), tabellaStampa('rif')); }
   if (id === 'tp') { const f = S.ftp || {}; return stampaHtml('Tappe – avanzamento delle procedure', `${n} procedure · ` + filtriTesto([['cerca', f.q], ['Gestore', f.g], ['situazione', f.s]]), tabellaStampa('tp')); }
+  if (id === 'cbil') { const f = S.fcb, r = S.rows_cbil, t = s => somma(r.filter(x => x.sezione === s), x => x.importo);
+    const sez = (s, tit) => `<tr><td colspan="3"><b>${tit}</b></td></tr>` + r.filter(x => x.sezione === s).map(x => `<tr><td>${h(x.conto)}</td><td>${h(x.descrizione)}</td><td class="n">${euro(x.importo)}</td></tr>`).join('') + `<tr><td></td><td><b>Totale ${tit.toLowerCase()}</b></td><td class="n"><b>${euro(t(s))}</b></td></tr>`;
+    return stampaHtml('Bilancio', `stato patrimoniale al ${data(f.al)} · conto economico ${periodo(f.dal, f.al)} · ${f.st === 'definitiva' ? 'solo scritture definitive' : f.st === 'bozza' ? 'solo bozze' : 'bozze e definitive'}`,
+      `<table><thead><tr><th>Conto</th><th>Stato patrimoniale</th><th class="n">€</th></tr></thead><tbody>${sez('attivo', 'Attivo')}${sez('passivo', 'Passivo')}<tr><td></td><td><b>Risultato a pareggio</b></td><td class="n"><b>${euro(t('attivo') - t('passivo'))}</b></td></tr></tbody></table><br>
+       <table><thead><tr><th>Conto</th><th>Conto economico</th><th class="n">€</th></tr></thead><tbody>${sez('costi', 'Costi')}${sez('ricavi', 'Ricavi')}<tr><td></td><td><b>Risultato del periodo</b></td><td class="n"><b>${euro(t('ricavi') - t('costi'))}</b></td></tr></tbody></table>`); }
+  if (id === 'cgio') { const f = S.fcg;
+    return stampaHtml('Libro giornale', `${periodo(f.dal, f.al)} · ${S.gruppi_cgio.length} scritture · ` + filtriTesto([['conto', f.conto], ['soggetto', f.sog], ['cerca', f.q], ['stato', f.st]]),
+      `<table><thead><tr><th>Data</th><th class="n">N.</th><th>Conto</th><th>Descrizione</th><th>Soggetto</th><th class="n">Dare</th><th class="n">Avere</th></tr></thead><tbody>${S.gruppi_cgio.map(g => `<tr><td>${data(g.t.data)}</td><td class="n">${h(g.t.numero)}</td><td colspan="5"><b>${h(g.t.descrizione)}</b>${g.t.stato === 'bozza' ? ' (bozza)' : ''}</td></tr>` + g.r.map(x => `<tr><td></td><td></td><td>${h(x.conto)}</td><td>${h(x.conto_descrizione)}</td><td>${h(x.soggetto || '')}</td><td class="n">${euroSe(x.dare)}</td><td class="n">${euroSe(x.avere)}</td></tr>`).join('')).join('')}</tbody>
+       <tfoot><tr><td colspan="5">Totale</td><td class="n">${euro(somma(S.rows_cgio, x => x.dare))}</td><td class="n">${euro(somma(S.rows_cgio, x => x.avere))}</td></tr></tfoot></table>`); }
+  if (id === 'cpar') { const f = S.fcp; return stampaHtml('Partitari', `${periodo(f.dal, f.al)} · ${n} partite · ` + filtriTesto([['conto', f.conto], ['cerca', f.q], ['anche saldati', f.z ? 'sì' : ''], ['stato', f.st]]), tabellaStampa('cpar')); }
+  if (id === 'cpdc') { const f = S.fcpc; return stampaHtml('Piano dei conti', `${n} conti · ` + filtriTesto([['cerca', f.q], ['sezione', SEZ_TIT[f.s]], ['solo da confermare', f.dc ? 'sì' : '']]), tabellaStampa('cpdc')); }
   if (id === 'om') { const f = S.fom || {}; return stampaHtml('Omologhe e insinuazione del compenso OCC', `${n} procedure · ` + filtriTesto([['cerca', f.q], ['situazione', f.s], ['esito', f.e], ['omologa dal', data(f.dal)], ['al', data(f.al)]]), tabellaStampa('om')); }
 }
 const btnStampa = id => `<button class="b2" onclick="stampaVista('${id}')" title="Stampa l'elenco con i filtri attuali; per il PDF scegli «Salva come PDF» come stampante">Stampa / PDF</button>`;
@@ -1800,6 +1815,211 @@ function disegnaEc() {
     {t: 'Saldo', n: 1, v: x => Number(x.saldo), f: x => '<b>' + euro(x.saldo) + '</b>'}, {t: 'Procedura', v: x => x.procedura},
     {t: 'Descrizione', w: 1, v: x => x.descrizione}, {t: 'Note', w: 1, v: x => x.note}], r, 'apriIncassoRiga');
 }
+
+// ---------- CONTABILITÀ (v60, 05/12/2026, richiesta di Giampaolo): sola lettura, solo admin ----------
+// Fonti nel db: funzione occ.bilancio(dal, al, solo_definitive), vista occ.v_giornale (una riga per riga di scrittura), tabelle occ.conti e occ.scritture.
+// Stato patrimoniale = saldi dall'inizio della contabilità (apertura 1/1/2026) fino ad «al»; conto economico = movimenti tra «dal» e «al».
+const C_INIZIO = '2026-01-01';
+const SEZ_TIT = {attivo: 'Attivo', passivo: 'Passivo', costi: 'Costi', ricavi: 'Ricavi', apertura_chiusura: 'Apertura e chiusura'};
+const DETT_TIT = {gestore: 'Gestori', fornitore: 'Fornitori', debitore: 'Clienti (debitori)', procedura: 'per procedura'};
+const dA = v => { const x = Math.round(Number(v || 0) * 100) / 100; return x === 0 ? '0,00' : euro(Math.abs(x)) + (x > 0 ? ' D' : ' A'); };
+function cFiltriBase(f) {
+  return `<label>Dal<input type="date" id="cdal" value="${h(f.dal)}"></label><label>Al<input type="date" id="cal" value="${h(f.al)}"></label>
+   <label>Scritture<select id="cst">${opt([['', 'bozze e definitive'], ['definitiva', 'solo definitive'], ['bozza', 'solo bozze']], f.st)}</select></label>`;
+}
+function cLeggiBase(f) { f.dal = $('#cdal').value || C_INIZIO; f.al = $('#cal').value || oggi(); f.st = $('#cst').value; return f; }
+const cFbase = () => ({dal: C_INIZIO, al: oggi(), st: ''});
+async function cCarica(forza) {
+  if (!forza && S.cg && Date.now() - S.cgT < 60000) return;
+  [S.cg, S.conti] = await Promise.all([api.list('v_giornale', {order: [['data'], ['numero'], ['scrittura_id'], ['riga_id']]}), api.list('conti', {order: [['codice']]})]);
+  S.cgT = Date.now(); S.contiM = {}; S.conti.forEach(c => S.contiM[c.codice] = c);
+}
+const cStatoOk = (r, st) => !st || r.stato === st;
+function cErrore(e) { $('#main').innerHTML = `<div class="avviso">Dati contabili non disponibili: ${h(e.message)}. Le tabelle contabili sono visibili solo agli amministratori.</div>`; }
+const cAvvisoBozze = f => f.st === 'definitiva' && !S.cg.some(r => r.stato === 'definitiva') ? '<div class="avviso">Non ci sono ancora scritture definitive: per ora sono tutte in bozza.</div>' : '';
+// riga cliccabile con il suo indirizzo (Ctrl/Cmd + clic = nuova scheda del browser), come le righe di tabella()
+function cRigaAttr(fn, k) {
+  const lk = '#t=' + encodeURIComponent(S.tab) + '&f=' + encodeURIComponent(fn) + '&k=' + encodeURIComponent(JSON.stringify(k));
+  return `class="cl" data-h="${h(lk)}" onclick="if(!rigaClic(event,this)){try{history.pushState(null,'',location.pathname+location.search+this.dataset.h)}catch(e){}${fn}(${h(JSON.stringify(k))})}" onauxclick="if(event.button===1)rigaClic(event,this)"`;
+}
+
+// --- Bilancio ---
+async function tabCBilancio() {
+  $('#main').innerHTML = 'Caricamento…';
+  const f = S.fcb || (S.fcb = cFbase());
+  try { await cCarica(); } catch (e) { return cErrore(e); }
+  $('#main').innerHTML = `<div class="filtri">${cFiltriBase(f)}
+   <button class="b2" onclick="scaricaCSV('bilancio_'+S.fcb.dal+'_'+S.fcb.al+'.csv',S.rows_cbil.map(r=>({sezione:r.sezione,mastro:r.mastro,conto:r.conto,descrizione:r.descrizione,dare:r.dare,avere:r.avere,importo:r.importo})))">Esporta CSV</button>${btnStampa('cbil')}
+   <button class="b2" onclick="cCarica(true).then(disegnaCBil)">Aggiorna</button></div>
+   <p class="nota">Stato patrimoniale: saldi dall'apertura del 1/1/2026 fino alla data «al». Conto economico: movimenti tra «dal» e «al». Clic su un conto per il mastro.</p><div id="lista"></div>`;
+  ['cdal', 'cal', 'cst'].forEach(id => $('#' + id).addEventListener('change', disegnaCBil));
+  disegnaCBil();
+}
+S.ridisegna_cbil = () => disegnaCBil();
+function cSaldi(dal, al, st) {
+  const M = {};
+  S.cg.forEach(r => { if (r.data < dal || r.data > al || !cStatoOk(r, st)) return; const m = M[r.conto] || (M[r.conto] = {dare: 0, avere: 0}); m.dare += nz(r.dare); m.avere += nz(r.avere); });
+  return M;
+}
+function disegnaCBil() {
+  const f = cLeggiBase(S.fcb);
+  const sp = cSaldi('0000-01-01', f.al, f.st), ce = cSaldi(f.dal, f.al, f.st), righe = [];
+  S.conti.forEach(c => {
+    if (c.sezione === 'apertura_chiusura') return;
+    const m = (c.sezione === 'attivo' || c.sezione === 'passivo' ? sp : ce)[c.codice]; if (!m) return;
+    const saldo = Math.round((m.dare - m.avere) * 100) / 100; if (!saldo) return;
+    righe.push({sezione: c.sezione, mastro: c.mastro, conto: c.codice, descrizione: c.descrizione, da_confermare: c.da_confermare, dare: Math.round(m.dare * 100) / 100, avere: Math.round(m.avere * 100) / 100, importo: c.sezione === 'attivo' || c.sezione === 'costi' ? saldo : -saldo});
+  });
+  S.rows_cbil = righe;
+  const tot = s => Math.round(somma(righe.filter(r => r.sezione === s), r => r.importo) * 100) / 100;
+  const ta = tot('attivo'), tp = tot('passivo'), tc = tot('costi'), tr = tot('ricavi');
+  const sez = (s, tit) => { const rr = righe.filter(r => r.sezione === s); return `<tr class="grp"><td colspan="4"><b>${tit}</b></td></tr>` + (rr.length ? rr.map(r => `<tr ${cRigaAttr('apriMastro', {conto: r.conto})}><td><a class="rl" href="#" onclick="event.preventDefault()">${h(r.conto)}</a></td><td class="wrap">${h(r.descrizione)}${r.da_confermare ? ' <span class="tag w" title="Codice nuovo, da confermare con il commercialista">da confermare</span>' : ''}</td><td class="n">${euro(r.importo)}</td><td></td></tr>`).join('') : '<tr><td colspan="4" class="nota">nessun conto con saldo</td></tr>')
+    + `<tr><td></td><td><b>Totale ${tit.toLowerCase()}</b></td><td class="n"><b>${euro(tot(s))}</b></td><td></td></tr>`; };
+  const ris = (t, v) => `<tr class="sopra"><td></td><td><b>${t}</b></td><td class="n"><b style="color:${v < 0 ? 'var(--err)' : 'inherit'}">${euro(v)}</b></td><td></td></tr>`;
+  const quadra = Math.abs((ta - tp) - (tr - tc)) < 0.005 || f.dal > C_INIZIO;
+  $('#lista').innerHTML = cAvvisoBozze(f) + `<div class="conta">${righe.length} conti con saldo · stato patrimoniale al ${data(f.al)} · conto economico ${periodo(f.dal, f.al)}${f.st ? ' · ' + (f.st === 'bozza' ? 'solo bozze' : 'solo definitive') : ''}</div>
+   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(460px,1fr));gap:12px;align-items:start">
+   <div class="tab"><table><thead><tr><th>Conto</th><th>Stato patrimoniale</th><th class="n">€</th><th></th></tr></thead><tbody>${sez('attivo', 'Attivo')}${sez('passivo', 'Passivo')}${ris((ta - tp) >= 0 ? 'Utile a pareggio' : 'Perdita a pareggio', ta - tp)}</tbody></table></div>
+   <div class="tab"><table><thead><tr><th>Conto</th><th>Conto economico</th><th class="n">€</th><th></th></tr></thead><tbody>${sez('costi', 'Costi')}${sez('ricavi', 'Ricavi')}${ris((tr - tc) >= 0 ? 'Utile del periodo' : 'Perdita del periodo', tr - tc)}</tbody></table></div></div>
+   ${quadra ? '' : `<div class="avviso">Attenzione: il risultato dello stato patrimoniale (${euro(ta - tp)}) non coincide con quello del conto economico (${euro(tr - tc)}).</div>`}
+   ${f.dal > C_INIZIO ? '<p class="nota">Con «dal» dopo il 1/1/2026 l\'utile a pareggio comprende anche il risultato dei mesi precedenti, quindi può differire dall\'utile del periodo.</p>' : ''}`;
+}
+
+// --- Mastro (finestra di dettaglio): da Bilancio, Piano dei conti e Partitari ---
+async function apriMastro(k) {
+  k = k || {}; const conto = k.conto; if (!conto) return;
+  try { await cCarica(); } catch (e) { return toast(e.message, true); }
+  const f = ({cbil: S.fcb, cgio: S.fcg, cpar: S.fcp})[S.tab] || cFbase(), c = S.contiM[conto] || {descrizione: ''}, sid = k.soggetto_id != null && k.soggetto_id !== '' ? Number(k.soggetto_id) : null;
+  const tutte = S.cg.filter(r => r.conto === conto && cStatoOk(r, f.st) && (sid == null || r.soggetto_id === sid) && r.data <= f.al);
+  const prima = tutte.filter(r => r.data < f.dal), periodoR = tutte.filter(r => r.data >= f.dal);
+  let s = Math.round((somma(prima, r => r.dare) - somma(prima, r => r.avere)) * 100) / 100; const ini = s;
+  const righe = periodoR.map(r => { s = Math.round((s + nz(r.dare) - nz(r.avere)) * 100) / 100; return {...r, _saldo: s}; });
+  S.rows_mastro = righe;
+  const sog = sid != null ? (righe[0] || prima[0] || {}).soggetto || ('soggetto ' + sid) : '';
+  apri(`Mastro ${conto} – ${c.descrizione}${sog ? ' – ' + sog : ''}`, `<div class="box"><div class="nota">${periodo(f.dal, f.al)}${f.st ? ' · ' + (f.st === 'bozza' ? 'solo bozze' : 'solo definitive') : ''} · sezione ${h(SEZ_TIT[c.sezione] || c.sezione || '')}${c.da_confermare ? ' · <span class="tag w">codice da confermare</span>' : ''} · clic su una riga per la scrittura completa</div>
+   <div class="riep" style="display:flex;gap:24px;margin:8px 0;flex-wrap:wrap"><span>Saldo iniziale: <b>${dA(ini)}</b></span><span>Dare: <b>€ ${euro(somma(righe, r => r.dare))}</b></span><span>Avere: <b>€ ${euro(somma(righe, r => r.avere))}</b></span><span>Saldo finale: <b>${dA(s)}</b></span></div>
+   <button class="b2" onclick="scaricaCSV('mastro_${h(conto)}_'+oggi()+'.csv',S.rows_mastro.map(r=>({data:r.data,numero:r.numero,descrizione:r.descrizione,riga:r.riga_descrizione,soggetto:r.soggetto,dare:r.dare,avere:r.avere,saldo:r._saldo,stato:r.stato})))">Esporta CSV</button></div>
+   <div class="tab"><table><thead><tr><th>Data</th><th class="n">N.</th><th>Descrizione</th>${sid == null ? '<th>Soggetto</th>' : ''}<th class="n">Dare</th><th class="n">Avere</th><th class="n">Saldo</th><th>Stato</th></tr></thead><tbody>
+   ${righe.map(r => `<tr ${cRigaAttr('apriScrittura', {scrittura_id: r.scrittura_id})}><td>${data(r.data)}</td><td class="n">${h(r.numero)}</td><td class="wrap">${h(r.descrizione)}${r.riga_descrizione && r.riga_descrizione !== r.descrizione ? `<br><span class="nota">${h(r.riga_descrizione)}</span>` : ''}</td>${sid == null ? `<td>${h(r.soggetto || '')}</td>` : ''}<td class="n">${euroSe(r.dare)}</td><td class="n">${euroSe(r.avere)}</td><td class="n">${dA(r._saldo)}</td><td>${r.stato === 'bozza' ? '<span class="tag w">bozza</span>' : '<span class="tag">definitiva</span>'}</td></tr>`).join('') || `<tr><td colspan="8" class="nota">Nessun movimento nel periodo</td></tr>`}
+   </tbody></table></div>`, true);
+}
+
+// --- Scrittura (finestra di dettaglio) ---
+async function apriScrittura(k) {
+  const id = Number((k || {}).scrittura_id); if (!id) return;
+  try { await cCarica(); } catch (e) { return toast(e.message, true); }
+  const rr = S.cg.filter(r => r.scrittura_id === id); if (!rr.length) return toast('Scrittura non trovata', true);
+  let sc = {}; try { sc = (await api.list('scritture', {f: [['eq', 'id', id]]}))[0] || {}; } catch (e) {}
+  const t = rr[0];
+  apri(`Scrittura n. ${t.numero || id} del ${data(t.data)}`, `<div class="box"><h3>${h(t.descrizione || '')}</h3>
+   <div class="nota">Stato: ${t.stato === 'bozza' ? '<span class="tag w">bozza</span>' : '<span class="tag">definitiva</span>'} · regola ${h(t.regola || '—')} · origine ${h(t.origine || '—')}${t.incasso_id ? ' · movimento di banca n. ' + h(t.incasso_id) : ''}${t.bonifico_gestore_id ? ' · bonifico Gestore n. ' + h(t.bonifico_gestore_id) : ''}</div>
+   ${sc.note ? `<p class="nota" style="white-space:pre-wrap">Note: ${h(sc.note)}</p>` : ''}</div>
+   <div class="tab"><table><thead><tr><th>Conto</th><th>Descrizione conto</th><th>Soggetto</th><th>Descrizione riga</th><th class="n">Dare</th><th class="n">Avere</th></tr></thead><tbody>
+   ${rr.map(r => `<tr ${cRigaAttr('apriMastro', {conto: r.conto})}><td>${h(r.conto)}</td><td>${h(r.conto_descrizione)}</td><td>${h(r.soggetto || '')}</td><td class="wrap">${h(r.riga_descrizione || '')}</td><td class="n">${euroSe(r.dare)}</td><td class="n">${euroSe(r.avere)}</td></tr>`).join('')}</tbody>
+   <tfoot><tr><td colspan="4">Totale</td><td class="n">${euro(somma(rr, r => r.dare))}</td><td class="n">${euro(somma(rr, r => r.avere))}</td></tr></tfoot></table></div>`, true);
+}
+
+// --- Libro giornale ---
+async function tabCGiornale() {
+  $('#main').innerHTML = 'Caricamento…';
+  const f = S.fcg || (S.fcg = {...cFbase(), conto: '', sog: '', q: ''});
+  try { await cCarica(); } catch (e) { return cErrore(e); }
+  const usati = new Set(S.cg.map(r => r.conto)), sogg = [...new Set(S.cg.map(r => r.soggetto).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'it'));
+  $('#main').innerHTML = `<div class="filtri">${cFiltriBase(f)}
+   <label>Conto<select id="cco">${opt(S.conti.filter(c => usati.has(c.codice)).map(c => [c.codice, c.codice + ' ' + c.descrizione]), f.conto, 'tutti')}</select></label>
+   <label>Soggetto<input id="csog" list="csogl" value="${h(f.sog)}" size="22" placeholder="nome"><datalist id="csogl">${sogg.map(s => `<option value="${h(s)}">`).join('')}</datalist></label>
+   <label>Cerca<input id="cq" value="${h(f.q)}" size="20" placeholder="descrizione, importo"></label>
+   <button class="b2" onclick="scaricaCSV('libro-giornale_'+oggi()+'.csv',S.rows_cgio.map(r=>({data:r.data,numero:r.numero,descrizione:r.descrizione,conto:r.conto,conto_descrizione:r.conto_descrizione,soggetto:r.soggetto,riga:r.riga_descrizione,dare:r.dare,avere:r.avere,stato:r.stato})))">Esporta CSV</button>${btnStampa('cgio')}
+   <button class="b2" onclick="cCarica(true).then(disegnaCGio)">Aggiorna</button></div>
+   <p class="nota">Con un filtro per conto o soggetto si vedono le scritture intere; le righe che corrispondono sono evidenziate. Clic sull'intestazione per la scrittura, su una riga per il mastro del conto.</p><div id="lista"></div>`;
+  ['cdal', 'cal', 'cst', 'cco'].forEach(id => $('#' + id).addEventListener('change', disegnaCGio));
+  ['csog', 'cq'].forEach(id => $('#' + id).addEventListener('input', disegnaCGio));
+  disegnaCGio();
+}
+S.ridisegna_cgio = () => disegnaCGio();
+function disegnaCGio() {
+  const f = cLeggiBase(S.fcg); f.conto = $('#cco').value; f.sog = $('#csog').value.trim(); f.q = $('#cq').value.trim().toLowerCase();
+  const sl = f.sog.toLowerCase();
+  const corr = r => (!f.conto || r.conto === f.conto) && (!sl || String(r.soggetto || '').toLowerCase().includes(sl));
+  const G = new Map();
+  S.cg.forEach(r => { if (r.data < f.dal || r.data > f.al || !cStatoOk(r, f.st)) return; let g = G.get(r.scrittura_id); if (!g) G.set(r.scrittura_id, g = {t: r, r: []}); g.r.push(r); });
+  let gr = [...G.values()].filter(g => (!f.conto && !sl || g.r.some(corr)) && (!f.q || g.r.some(r => [r.descrizione, r.riga_descrizione, r.conto_descrizione, r.soggetto, euro(r.dare), euro(r.avere)].join(' ').toLowerCase().includes(f.q))));
+  S.rows_cgio = gr.flatMap(g => g.r); S.gruppi_cgio = gr;
+  const filtro = f.conto || sl, MAX = 400, vis = gr.slice(0, MAX);
+  const td = S.rows_cgio.filter(r => !filtro || corr(r));
+  $('#lista').innerHTML = cAvvisoBozze(f) + `<div class="conta">${gr.length} scritture · ${S.rows_cgio.length} righe${filtro ? ` · righe evidenziate: dare € ${euro(somma(td, r => r.dare))}, avere € ${euro(somma(td, r => r.avere))}, saldo ${dA(somma(td, r => r.dare) - somma(td, r => r.avere))}` : ` · dare € ${euro(somma(S.rows_cgio, r => r.dare))} · avere € ${euro(somma(S.rows_cgio, r => r.avere))}`}${gr.length > MAX ? ` · <b>mostrate le prime ${MAX}</b>: restringi le date o usa i filtri (CSV e stampa le comprendono tutte)` : ''}</div>`
+   + `<div class="tab"><table><thead><tr><th>Data</th><th class="n">N.</th><th>Conto</th><th>Descrizione</th><th>Soggetto</th><th class="n">Dare</th><th class="n">Avere</th></tr></thead><tbody>
+   ${vis.map(g => `<tr class="grp cl" ${cRigaAttr('apriScrittura', {scrittura_id: g.t.scrittura_id}).replace('class="cl" ', '')}><td>${data(g.t.data)}</td><td class="n">${h(g.t.numero)}</td><td colspan="3" class="wrap"><b>${h(g.t.descrizione)}</b>${g.t.stato === 'bozza' ? ' <span class="tag w">bozza</span>' : ''}</td><td></td><td></td></tr>`
+     + g.r.map(r => `<tr ${cRigaAttr('apriMastro', {conto: r.conto})}${filtro && corr(r) ? ' style="background:var(--warnbg)"' : ''}><td></td><td></td><td>${h(r.conto)}</td><td class="wrap">${h(r.conto_descrizione)}${r.riga_descrizione && r.riga_descrizione !== g.t.descrizione ? `<br><span class="nota">${h(r.riga_descrizione)}</span>` : ''}</td><td>${h(r.soggetto || '')}</td><td class="n">${euroSe(r.dare)}</td><td class="n">${euroSe(r.avere)}</td></tr>`).join('')).join('')
+     || '<tr><td colspan="7" class="nota">Nessuna scrittura con questi filtri</td></tr>'}</tbody></table></div>`;
+}
+
+// --- Partitari (clienti, fornitori, Gestori) ---
+async function tabCPartitari() {
+  $('#main').innerHTML = 'Caricamento…';
+  const f = S.fcp || (S.fcp = {...cFbase(), conto: '', q: '', z: false});
+  try { await cCarica(); } catch (e) { return cErrore(e); }
+  const cd = S.conti.filter(c => ['gestore', 'fornitore', 'debitore'].includes(c.dettaglio) && ['attivo', 'passivo'].includes(c.sezione));
+  $('#main').innerHTML = `<div class="filtri">${cFiltriBase(f)}
+   <label>Conto<select id="cco">${opt(cd.map(c => [c.codice, `${c.codice} ${c.descrizione} (${DETT_TIT[c.dettaglio]})`]), f.conto, 'tutti')}</select></label>
+   <label>Cerca<input id="cq" value="${h(f.q)}" size="22" placeholder="soggetto"></label>
+   <label class="chk" style="flex-direction:row;align-items:center;gap:6px"><input type="checkbox" id="cz" ${f.z ? 'checked' : ''}> anche saldati</label>
+   <button class="b2" onclick="scaricaCSV('partitari_'+oggi()+'.csv',S.rows_cpar.map(r=>({conto:r.conto,conto_descrizione:r.conto_descrizione,soggetto:r.soggetto,saldo_iniziale:r.ini,dare:r.dare,avere:r.avere,saldo_finale:r.fin})))">Esporta CSV</button>${btnStampa('cpar')}
+   <button class="b2" onclick="cCarica(true).then(disegnaCPar)">Aggiorna</button></div>
+   <p class="nota">Saldi per soggetto dei conti con dettaglio (clienti, fornitori, debiti verso i Gestori). D = saldo in dare (credito dell'OCC), A = saldo in avere (debito dell'OCC). Clic su una riga per i movimenti.</p><div id="lista"></div>`;
+  ['cdal', 'cal', 'cst', 'cco', 'cz'].forEach(id => $('#' + id).addEventListener('change', disegnaCPar));
+  $('#cq').addEventListener('input', disegnaCPar);
+  disegnaCPar();
+}
+S.ridisegna_cpar = () => disegnaCPar();
+function disegnaCPar() {
+  const f = cLeggiBase(S.fcp); f.conto = $('#cco').value; f.q = $('#cq').value.trim().toLowerCase(); f.z = $('#cz').checked;
+  const P = {}, r2 = v => Math.round(v * 100) / 100;
+  S.cg.forEach(r => {
+    const c = S.contiM[r.conto]; if (!c || !['gestore', 'fornitore', 'debitore'].includes(c.dettaglio) || !['attivo', 'passivo'].includes(c.sezione)) return;
+    if (r.data > f.al || !cStatoOk(r, f.st) || (f.conto && r.conto !== f.conto)) return;
+    const k = r.conto + '|' + (r.soggetto_id ?? ''), p = P[k] || (P[k] = {conto: r.conto, conto_descrizione: c.descrizione, tipo: DETT_TIT[c.dettaglio], soggetto_id: r.soggetto_id ?? '', soggetto: r.soggetto || '(senza soggetto)', ini: 0, dare: 0, avere: 0, ultimo: ''});
+    if (r.data < f.dal) p.ini += nz(r.dare) - nz(r.avere); else { p.dare += nz(r.dare); p.avere += nz(r.avere); }
+    if (r.data > p.ultimo) p.ultimo = r.data;
+  });
+  let righe = Object.values(P).map(p => ({...p, ini: r2(p.ini), dare: r2(p.dare), avere: r2(p.avere), fin: r2(p.ini + p.dare - p.avere)}))
+    .filter(p => (f.z || p.fin !== 0) && (!f.q || p.soggetto.toLowerCase().includes(f.q)));
+  righe.sort((a, b) => a.conto.localeCompare(b.conto) || a.soggetto.localeCompare(b.soggetto, 'it'));
+  const tot = righe.reduce((s, r) => s + r.fin, 0);
+  $('#lista').innerHTML = cAvvisoBozze(f) + `<div class="conta">${righe.length} partite · saldo complessivo ${dA(tot)}</div>` + tabella('cpar', [
+    {t: 'Conto', v: r => r.conto}, {t: 'Descrizione conto', v: r => r.conto_descrizione}, {t: 'Soggetto', v: r => r.soggetto},
+    {t: 'Saldo iniziale', n: 1, v: r => r.ini, f: r => dA(r.ini)}, {t: 'Dare', n: 1, v: r => r.dare, f: r => euroSe(r.dare)}, {t: 'Avere', n: 1, v: r => r.avere, f: r => euroSe(r.avere)},
+    {t: 'Saldo finale', n: 1, v: r => r.fin, f: r => '<b>' + dA(r.fin) + '</b>'}, {t: 'Ultimo movimento', v: r => r.ultimo, f: r => data(r.ultimo)}], righe, 'apriPartita',
+    `<td colspan="3">Totale</td><td class="n">${dA(somma(righe, r => r.ini))}</td><td class="n">${euro(somma(righe, r => r.dare))}</td><td class="n">${euro(somma(righe, r => r.avere))}</td><td class="n">${dA(tot)}</td><td></td>`);
+}
+function apriPartita(r) { return apriMastro({conto: r.conto, soggetto_id: r.soggetto_id}); }
+
+// --- Piano dei conti ---
+async function tabCPiano() {
+  $('#main').innerHTML = 'Caricamento…';
+  const f = S.fcpc || (S.fcpc = {q: '', s: '', dc: false});
+  try { await cCarica(); } catch (e) { return cErrore(e); }
+  const ndc = S.conti.filter(c => c.da_confermare).length;
+  $('#main').innerHTML = `<div class="filtri"><label>Cerca<input id="cq" value="${h(f.q)}" size="24" placeholder="codice o descrizione"></label>
+   <label>Sezione<select id="cs">${opt(Object.entries(SEZ_TIT), f.s, 'tutte')}</select></label>
+   <label class="chk" style="flex-direction:row;align-items:center;gap:6px"><input type="checkbox" id="cdc" ${f.dc ? 'checked' : ''}> solo da confermare (${ndc})</label>
+   <button class="b2" onclick="scaricaCSV('piano-dei-conti_'+oggi()+'.csv',S.rows_cpdc.map(c=>({codice:c.codice,descrizione:c.descrizione,mastro:c.mastro,sezione:c.sezione,dettaglio:c.dettaglio,da_confermare:c.da_confermare?'sì':'',attivo:c.attivo?'sì':'no',note:c.note})))">Esporta CSV</button>${btnStampa('cpdc')}</div>
+   <p class="nota">Sola lettura. In arancione i codici nuovi da confermare con il commercialista. Clic su un conto per il mastro dal 1/1/2026 a oggi.</p><div id="lista"></div>`;
+  $('#cq').addEventListener('input', disegnaCPdc); ['cs', 'cdc'].forEach(id => $('#' + id).addEventListener('change', disegnaCPdc));
+  disegnaCPdc();
+}
+S.ridisegna_cpdc = () => disegnaCPdc();
+function disegnaCPdc() {
+  const f = Object.assign(S.fcpc, {q: $('#cq').value.trim().toLowerCase(), s: $('#cs').value, dc: $('#cdc').checked});
+  const usati = new Set(S.cg.map(r => r.conto));
+  const righe = S.conti.filter(c => (!f.q || (c.codice + ' ' + c.descrizione + ' ' + (c.note || '')).toLowerCase().includes(f.q)) && (!f.s || c.sezione === f.s) && (!f.dc || c.da_confermare))
+    .map(c => ({...c, conto: c.codice, _usato: usati.has(c.codice), _cls: c.da_confermare ? 'dacf' : ''}));
+  $('#lista').innerHTML = `<div class="conta">${righe.length} conti</div>` + tabella('cpdc', [
+    {t: 'Codice', v: c => c.codice}, {t: 'Descrizione', v: c => c.descrizione, f: c => h(c.descrizione) + (c.da_confermare ? ' <span class="tag w">da confermare</span>' : '')},
+    {t: 'Mastro', v: c => c.mastro}, {t: 'Sezione', v: c => SEZ_TIT[c.sezione] || c.sezione}, {t: 'Dettaglio\nper soggetto', v: c => DETT_TIT[c.dettaglio] || ''},
+    {t: 'Movimentato', v: c => c._usato ? 'sì' : ''}, {t: 'Attivo', v: c => c.attivo === false ? 'no' : 'sì'}, {t: 'Note', w: 1, v: c => c.note}], righe, 'apriMastroPdc');
+}
+function apriMastroPdc(r) { return apriMastro({conto: r.conto || r.codice}); }
 
 // ---------- DA PAGARE ----------
 async function tabDaPagare() {
